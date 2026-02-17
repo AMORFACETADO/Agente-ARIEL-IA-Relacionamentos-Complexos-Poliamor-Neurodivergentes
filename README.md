@@ -1,0 +1,2 @@
+# Agente-ARIEL-IA-Relacionamentos-Complexos-Poliamor-Neurodivergentes
+AMORFACETADO: Assistente de Inteligência Emocional Lógica para Poliamor e Neurodiversidade. O Agente ARIEL utiliza V8 Isolates e arquitetura Stateless para garantir privacidade absoluta. Foco em Comunicação Não-Violenta, Metamours, NRE e suporte a Autismo/TDAH. Código adaptado, processado na borda para segurança e baixa carga cognitiva.
