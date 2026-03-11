@@ -46,7 +46,7 @@ Desenvolvida para rodar na infraestrutura de V8 Isolates dos Cloudflare Workers,
 
 O Agente ARIEL foi desenhado para ser acessado diretamente, sem barreiras de entrada.
 
-1. Acesse a plataforma através do link <a title="AmorFacetado.com" target="_blank" href="https://www.amorfacetado.com  ">AMORFACETADO</a>
+1. Acesse a plataforma através do link <a title="AmorFacetado.com" target="_blank" href="https://www.amorfacetado.com  ">www.AMORFACETADO.com</a>
 2. Inicie sua conversa sem necessidade de login.
 3. Utilize comandos naturais para suporte emocional e lógico.
 
